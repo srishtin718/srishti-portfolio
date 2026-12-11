@@ -1,0 +1,765 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Srishti Navin — CSE (AI &amp; ML) Developer Portfolio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="fb9154c06d19d184===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'wine-black': '#160D12',
+        'burgundy': '#35131F',
+        'rose-red': '#A44760',
+        'dusty-rose': '#D88A9B',
+        'champagne': '#E8C9B8',
+        'warm-ivory': '#F8F0ED',
+        'surface': '#160D12',
+        'on-surface': '#F8F0ED',
+        'on-surface-variant': '#D4C2C9',
+        'surface-container-low': '#231018',
+        'surface-container': '#35131F',
+        'surface-container-high': '#461B2A',
+        'surface-container-highest': '#582436',
+        'primary': '#A44760',
+        'on-primary': '#F8F0ED',
+        'secondary': '#D88A9B',
+        'on-secondary': '#160D12',
+        'tertiary': '#E8C9B8',
+        'on-tertiary': '#160D12',
+        'outline': '#82737A',
+        'outline-variant': '#504349',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '14px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Source Code Pro"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-1px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '1.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '350ms',
+        'hover-lift': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'hover-lift': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'hover-lift': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@0,5..1200,400..700;1,5..1200,400..600&amp;family=Poppins:wght@300;400;500;600&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .burgundy-radial-glow {
+      background: radial-gradient(circle at 50% 45%, rgba(164, 71, 96, 0.28) 0%, rgba(53, 19, 31, 0.18) 45%, rgba(22, 13, 18, 0) 75%);
+    }
+    .portrait-vignette {
+      background: linear-gradient(180deg, rgba(22, 13, 18, 0.08) 0%, rgba(22, 13, 18, 0) 35%, rgba(22, 13, 18, 0.35) 100%);
+    }
+  </style>
+</head>
+<body class="bg-wine-black text-on-surface font-body antialiased selection:bg-rose-red selection:text-warm-ivory">
+  <div class="min-h-screen flex flex-col bg-wine-black">
+
+    <!-- Sticky Navigation Bar (Glassmorphism used sparingly) -->
+    <header class="sticky top-0 z-50 w-full bg-wine-black/80 backdrop-blur-md border-b border-champagne/15">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="#hero" class="flex items-center gap-gutter-sm group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne rounded-sm">
+          <span class="w-8 h-8 rounded-full bg-burgundy border border-champagne/40 flex items-center justify-center font-display text-title-md text-champagne transition-colors duration-state-change group-hover:bg-rose-red group-hover:text-warm-ivory">S</span>
+          <span data-design-text-token="title-md" class="font-headline text-title-md text-warm-ivory tracking-tight">Srishti Navin</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="#about" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface-variant hover:text-champagne transition-colors duration-state-change">About</a>
+          <a href="#education" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface-variant hover:text-champagne transition-colors duration-state-change">Education</a>
+          <a href="#skills" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface-variant hover:text-champagne transition-colors duration-state-change">Skills</a>
+          <a href="#projects" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface-variant hover:text-champagne transition-colors duration-state-change">Projects</a>
+          <a href="#certifications" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface-variant hover:text-champagne transition-colors duration-state-change">Certifications</a>
+          <a href="#contact" data-design-text-token="label-lg" class="font-body text-label-lg text-champagne hover:text-warm-ivory transition-colors duration-state-change">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="#contact" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2 rounded-full bg-burgundy/70 text-champagne border border-champagne/40 transition-colors duration-state-change ease-state-change hover:bg-burgundy hover:border-champagne focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne">
+            <span data-design-text-token="label-lg" class="font-body text-label-lg">Get in Touch</span>
+          </a>
+
+          <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-full bg-burgundy text-champagne border border-champagne/25 transition-colors duration-state-change ease-state-change hover:bg-rose-red hover:text-warm-ivory focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <nav id="mobile-nav-drawer" aria-label="Mobile navigation" hidden class="md:hidden border-t border-champagne/15 bg-wine-black/95 px-gutter-lg py-gutter-lg">
+        <div class="flex flex-col gap-gutter-md">
+          <a href="#about" data-design-text-token="label-lg" class="mobile-nav-link font-body text-label-lg text-on-surface-variant hover:text-champagne">About</a>
+          <a href="#education" data-design-text-token="label-lg" class="mobile-nav-link font-body text-label-lg text-on-surface-variant hover:text-champagne">Education</a>
+          <a href="#skills" data-design-text-token="label-lg" class="mobile-nav-link font-body text-label-lg text-on-surface-variant hover:text-champagne">Skills</a>
+          <a href="#projects" data-design-text-token="label-lg" class="mobile-nav-link font-body text-label-lg text-on-surface-variant hover:text-champagne">Projects</a>
+          <a href="#certifications" data-design-text-token="label-lg" class="mobile-nav-link font-body text-label-lg text-on-surface-variant hover:text-champagne">Certifications</a>
+          <a href="#contact" data-design-text-token="label-lg" class="mobile-nav-link font-body text-label-lg text-champagne hover:text-warm-ivory">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- HERO SECTION -->
+      <section id="hero" class="relative overflow-hidden py-section-sm md:py-section-lg border-b border-champagne/15">
+        <div class="max-w-[1200px] mx-auto px-gutter-lg">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+            <!-- Left Editorial Copy -->
+            <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+              <div class="inline-flex items-center gap-gutter-sm self-start px-gutter-md py-1.5 rounded-full bg-burgundy/80 border border-champagne/25">
+                <span class="w-2 h-2 rounded-full bg-dusty-rose" aria-hidden="true"></span>
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-dusty-rose">CSE | AI &amp; ML STUDENT</span>
+              </div>
+
+              <div class="flex flex-col gap-gutter-sm">
+                <p data-design-text-token="headline-md" class="font-headline text-headline-md text-champagne">
+                  Hello, I&#39;m Srishti Navin.
+                </p>
+                <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-warm-ivory text-balance">
+                  Creating. Coding. Innovating.
+                </h1>
+              </div>
+
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+                Aspiring Software Developer | Exploring AI &amp; Machine Learning.
+              </p>
+
+              <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+                <a href="#projects" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-rose-red text-on-primary border border-champagne/30 transition-transform duration-hover-lift ease-hover-lift hover:-translate-y-0.5 hover:bg-surface-container-high hover:border-champagne/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne">
+                  <span data-design-text-token="label-lg" class="font-body text-label-lg">Explore My Work</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_downward</span>
+                </a>
+
+                <button id="resume-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-burgundy/60 text-champagne border border-champagne/40 transition-transform duration-hover-lift ease-hover-lift hover:-translate-y-0.5 hover:bg-burgundy hover:border-champagne focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">download</span>
+                  <span data-design-text-token="label-lg" class="font-body text-label-lg">Download Resume</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Right Editorial Portrait Composition -->
+            <div class="lg:col-span-5 flex justify-center lg:justify-end">
+              <div class="relative w-full max-w-[380px] p-gutter-md">
+                <!-- Subtle Burgundy Glow -->
+                <div class="absolute -inset-6 burgundy-radial-glow rounded-xl pointer-events-none" aria-hidden="true"></div>
+
+                <!-- Champagne Outer Frame -->
+                <div class="relative rounded-lg p-2 bg-burgundy/50 border border-champagne/40">
+                  <div class="relative overflow-hidden rounded-md border border-champagne/25 bg-surface-container-low">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrCHeo0rdc25jhfowG9x-pe4zfQ-RA2UUyPO4x3TO-2ajegUyhlT5ENKsnY9ZbBZs3naxklOesKp65pebZtQIW0vnu09g2GsriTYF0_01dfwOFWqHeaa8p8x8lYX_ioEuYzKr2JaW9RfbOMJoka3HxYRhIMP2iU4-I_-gSR02DhANSIAfLQJcP1Mzr8_HxdIxcWgZYYh4Q5OOS9xR1fDfbnI8IXlU_YdNJHrvMglhGkFdvnYUK_Pumg2YC6f" alt="Portrait of Srishti Navin in a red outfit" class="w-full aspect-[3/4] object-cover object-top" data-stitch-original-src="bdf26360bbfed080===../../uploads/port-69d9f6.jpg">
+                    <div class="absolute inset-0 portrait-vignette pointer-events-none" aria-hidden="true"></div>
+                  </div>
+
+                  <!-- Editorial Glass Caption Pill -->
+                  <div class="mt-gutter-sm px-gutter-md py-gutter-sm rounded-md bg-wine-black/80 backdrop-blur-md border border-champagne/20 flex items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-champagne">BENGALURU, INDIA</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-dusty-rose">AI &amp; ML</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT SECTION (Two-Column Editorial Layout) -->
+      <section id="about" class="py-section-sm md:py-section-lg bg-burgundy/35 border-b border-champagne/15">
+        <div class="max-w-[1200px] mx-auto px-gutter-lg">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+            <!-- Left Column: Section Identity & Editorial Statement -->
+            <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-dusty-rose">About Me</span>
+              <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-warm-ivory text-balance">
+                Engineering clarity at the intersection of software &amp; intelligence.
+              </h2>
+              <div class="w-16 h-px bg-champagne/50 mt-gutter-xs" aria-hidden="true"></div>
+            </div>
+
+            <!-- Right Column: Narrative & Core Pillars -->
+            <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-warm-ivory text-pretty">
+                I am Srishti Navin, a Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning at REVA University, Bengaluru. Building on a strong technical diploma in Information Technology, I approach software development with both structured engineering discipline and creative curiosity.
+              </p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                From designing real-time campus utility platforms like LabSlot to architecting dependable Online Examination Systems, I enjoy translating complex requirements into intuitive, accessible interfaces backed by clean data models.
+              </p>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-gutter-sm">
+                <div class="p-gutter-lg rounded-md bg-burgundy border border-champagne/20 flex flex-col gap-gutter-xs">
+                  <span class="material-symbols-outlined text-champagne text-[22px]" aria-hidden="true">neurology</span>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-warm-ivory">AI &amp; ML Focus</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Exploring machine learning foundations, algorithmic problem solving, and intelligent automation.</p>
+                </div>
+                <div class="p-gutter-lg rounded-md bg-burgundy border border-champagne/20 flex flex-col gap-gutter-xs">
+                  <span class="material-symbols-outlined text-champagne text-[22px]" aria-hidden="true">layers</span>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-warm-ivory">Full-Stack Craft</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Building responsive web interfaces with React, JavaScript, SQL, and thoughtful visual hierarchy.</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- EDUCATION SECTION -->
+      <section id="education" class="py-section-sm md:py-section-lg border-b border-champagne/15">
+        <div class="max-w-[1200px] mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-dusty-rose">Academic Journey</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-warm-ivory">Education</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+            <!-- B.Tech Card -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-burgundy rounded-lg border border-champagne/25 p-gutter-xl flex flex-col justify-between gap-gutter-lg transition-transform duration-hover-lift ease-hover-lift hover:-translate-y-1 hover:border-champagne/50">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-md">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-champagne px-gutter-md py-1 rounded-full bg-wine-black/60 border border-champagne/25">2025 – 2029</span>
+                  <span class="material-symbols-outlined text-dusty-rose text-[24px]" aria-hidden="true">school</span>
+                </div>
+                <header class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-warm-ivory">B.Tech CSE (AI &amp; ML)</h3>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-dusty-rose">REVA University, Bengaluru</p>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                  Undergraduate specialization in Artificial Intelligence and Machine Learning, strengthening core computer science theory, data structures, and intelligent systems design.
+                </p>
+              </div>
+              <div class="pt-gutter-md border-t border-champagne/15 flex items-center gap-gutter-sm">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-champagne">Bachelor of Technology</span>
+              </div>
+            </article>
+
+            <!-- Diploma Card -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-burgundy rounded-lg border border-champagne/25 p-gutter-xl flex flex-col justify-between gap-gutter-lg transition-transform duration-hover-lift ease-hover-lift hover:-translate-y-1 hover:border-champagne/50">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-md">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-champagne px-gutter-md py-1 rounded-full bg-wine-black/60 border border-champagne/25">Completed</span>
+                  <span class="material-symbols-outlined text-dusty-rose text-[24px]" aria-hidden="true">workspace_premium</span>
+                </div>
+                <header class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-warm-ivory">Diploma in Information Technology</h3>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-dusty-rose">JSS Polytechnic for Women, Mysuru</p>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                  Built a hands-on engineering foundation across programming languages, relational databases, web technologies, and practical software project delivery.
+                </p>
+              </div>
+              <div class="pt-gutter-md border-t border-champagne/15 flex items-center gap-gutter-sm">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-champagne">Technical Diploma</span>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- SKILLS SECTION (Interactive Skill Display) -->
+      <section id="skills" class="py-section-sm md:py-section-lg bg-burgundy/25 border-b border-champagne/15">
+        <div class="max-w-[1200px] mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-dusty-rose">Technical Toolkit</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-warm-ivory">Interactive Skills</h2>
+            </div>
+
+            <!-- Filter Chips -->
+            <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filter skills by category">
+              <button data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" data-filter="all" aria-pressed="true" type="button" class="skill-filter-btn inline-flex items-center px-gutter-md py-gutter-sm rounded-full bg-rose-red text-on-primary border border-champagne/50 transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne">
+                <span data-design-text-token="label-md" class="font-label text-label-md">All (10)</span>
+              </button>
+              <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-filter="languages" aria-pressed="false" type="button" class="skill-filter-btn inline-flex items-center px-gutter-md py-gutter-sm rounded-full bg-burgundy text-warm-ivory border border-champagne/25 transition-colors duration-state-change ease-state-change hover:bg-surface-container-high hover:border-champagne/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne">
+                <span data-design-text-token="label-md" class="font-label text-label-md">Languages</span>
+              </button>
+              <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-filter="web" aria-pressed="false" type="button" class="skill-filter-btn inline-flex items-center px-gutter-md py-gutter-sm rounded-full bg-burgundy text-warm-ivory border border-champagne/25 transition-colors duration-state-change ease-state-change hover:bg-surface-container-high hover:border-champagne/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne">
+                <span data-design-text-token="label-md" class="font-label text-label-md">Web &amp; UI</span>
+              </button>
+              <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-filter="tools" aria-pressed="false" type="button" class="skill-filter-btn inline-flex items-center px-gutter-md py-gutter-sm rounded-full bg-burgundy text-warm-ivory border border-champagne/25 transition-colors duration-state-change ease-state-change hover:bg-surface-container-high hover:border-champagne/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne">
+                <span data-design-text-token="label-md" class="font-label text-label-md">Data &amp; Tools</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Interactive Skill Grid + Detail Spotlight -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+            <div id="skills-grid" class="lg:col-span-8 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-gutter-md">
+              <!-- Python -->
+              <button type="button" data-category="languages" data-skill="Python" data-role="AI &amp; ML / Scripting" data-detail="Primary language for machine learning workflows, data processing, and algorithmic problem solving." class="skill-card text-left p-gutter-md rounded-md bg-rose-red/25 border border-champagne/60 flex flex-col gap-gutter-sm transition-transform duration-hover-lift ease-hover-lift hover:-translate-y-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne">
+                <span class="material-symbols-outlined text-champagne text-[22px]" aria-hidden="true">terminal</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-warm-ivory">Python</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-dusty-rose">AI &amp; Core</span>
+              </button>
+
+              <!-- C -->
+              <button type="button" data-category="languages" data-skill="C" data-role="Systems &amp; Logic" data-detail="Strong grasp of memory fundamentals, pointers, structured logic, and foundational data structures." class="skill-card text-left p-gutter-md rounded-md bg-burgundy border border-champagne/20 flex flex-col gap-gutter-sm transition-transform duration-hover-lift ease-hover-lift hover:-translate-y-1 hover:border-champagne/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne">
+                <span class="material-symbols-outlined text-champagne text-[22px]" aria-hidden="true">memory</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-warm-ivory">C</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-dusty-rose">Systems</span>
+              </button>
+
+              <!-- Java -->
+              <button type="button" data-category="languages" data-skill="Java" data-role="Object-Oriented Design" data-detail="Object-oriented architecture, modular class design, and structured application development." class="skill-card text-left p-gutter-md rounded-md bg-burgundy border border-champagne/20 flex flex-col gap-gutter-sm transition-transform duration-hover-lift ease-hover-lift hover:-translate-y-1 hover:border-champagne/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne">
+                <span class="material-symbols-outlined text-champagne text-[22px]" aria-hidden="true">coffee</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-warm-ivory">Java</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-dusty-rose">OOP</span>
+              </button>
+
+              <!-- HTML -->
+              <button type="button" data-category="web" data-skill="HTML" data-role="Semantic Markup" data-detail="Accessible, semantic document structure engineered for clarity, SEO, and screen-reader precision." class="skill-card text-left p-gutter-md rounded-md bg-burgundy border border-champagne/20 flex flex-col gap-gutter-sm transition-transform duration-hover-lift ease-hover-lift hover:-translate-y-1 hover:border-champagne/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne">
+                <span class="material-symbols-outlined text-champagne text-[22px]" aria-hidden="true">code</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-warm-ivory">HTML</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-dusty-rose">Structure</span>
+              </button>
+
+              <!-- CSS -->
+              <button type="button" data-category="web" data-skill="CSS" data-role="Responsive Styling" data-detail="Editorial layouts with CSS Grid, Flexbox, custom properties, and refined motion transitions." class="skill-card text-left p-gutter-md rounded-md bg-burgundy border border-champagne/20 flex flex-col gap-gutter-sm transition-transform duration-hover-lift ease-hover-lift hover:-translate-y-1 hover:border-champagne/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne">
+                <span class="material-symbols-outlined text-champagne text-[22px]" aria-hidden="true">palette</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-warm-ivory">CSS</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-dusty-rose">Styling</span>
+              </button>
+
+              <!-- JavaScript -->
+              <button type="button" data-category="web" data-skill="JavaScript" data-role="Interactive Logic" data-detail="Dynamic DOM interactions, asynchronous data handling, and client-side state management." class="skill-card text-left p-gutter-md rounded-md bg-burgundy border border-champagne/20 flex flex-col gap-gutter-sm transition-transform duration-hover-lift ease-hover-lift hover:-translate-y-1 hover:border-champagne/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne">
+                <span class="material-symbols-outlined text-champagne text-[22px]" aria-hidden="true">javascript</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-warm-ivory">JavaScript</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-dusty-rose">Frontend</span>
+              </button>
+
+              <!-- React -->
+              <button type="button" data-category="web" data-skill="React" data-role="Component Architecture" data-detail="Building reusable UI components, interactive views, and responsive single-page applications." class="skill-card text-left p-gutter-md rounded-md bg-burgundy border border-champagne/20 flex flex-col gap-gutter-sm transition-transform duration-hover-lift ease-hover-lift hover:-translate-y-1 hover:border-champagne/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne">
+                <span class="material-symbols-outlined text-champagne text-[22px]" aria-hidden="true">deployed_code</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-warm-ivory">React</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-dusty-rose">UI Library</span>
+              </button>
+
+              <!-- SQL -->
+              <button type="button" data-category="tools" data-skill="SQL" data-role="Relational Databases" data-detail="Designing normalized schemas, writing analytical queries, and managing transactional integrity." class="skill-card text-left p-gutter-md rounded-md bg-burgundy border border-champagne/20 flex flex-col gap-gutter-sm transition-transform duration-hover-lift ease-hover-lift hover:-translate-y-1 hover:border-champagne/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne">
+                <span class="material-symbols-outlined text-champagne text-[22px]" aria-hidden="true">database</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-warm-ivory">SQL</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-dusty-rose">Database</span>
+              </button>
+
+              <!-- Git -->
+              <button type="button" data-category="tools" data-skill="Git" data-role="Version Control" data-detail="Clean commit history, feature branching workflows, and conflict-free collaborative development." class="skill-card text-left p-gutter-md rounded-md bg-burgundy border border-champagne/20 flex flex-col gap-gutter-sm transition-transform duration-hover-lift ease-hover-lift hover:-translate-y-1 hover:border-champagne/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne">
+                <span class="material-symbols-outlined text-champagne text-[22px]" aria-hidden="true">commit</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-warm-ivory">Git</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-dusty-rose">Versioning</span>
+              </button>
+
+              <!-- GitHub -->
+              <button type="button" data-category="tools" data-skill="GitHub" data-role="Code Collaboration" data-detail="Repository management, pull request reviews, issue tracking, and open-source publishing." class="skill-card text-left p-gutter-md rounded-md bg-burgundy border border-champagne/20 flex flex-col gap-gutter-sm transition-transform duration-hover-lift ease-hover-lift hover:-translate-y-1 hover:border-champagne/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne">
+                <span class="material-symbols-outlined text-champagne text-[22px]" aria-hidden="true">hub</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-warm-ivory">GitHub</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-dusty-rose">Platform</span>
+              </button>
+            </div>
+
+            <!-- Interactive Skill Spotlight Panel -->
+            <aside class="lg:col-span-4 bg-burgundy rounded-lg border border-champagne/30 p-gutter-xl flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-dusty-rose">Selected Skill</span>
+                <span class="material-symbols-outlined text-champagne text-[20px]" aria-hidden="true">auto_awesome</span>
+              </div>
+              <h3 id="spotlight-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-warm-ivory">Python</h3>
+              <p id="spotlight-role" data-design-text-token="label-md" class="font-label text-label-md text-champagne">AI &amp; ML / Scripting</p>
+              <p id="spotlight-detail" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Primary language for machine learning workflows, data processing, and algorithmic problem solving.
+              </p>
+              <div class="pt-gutter-sm border-t border-champagne/15">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Click any skill tile to inspect focus area</span>
+              </div>
+            </aside>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- PROJECTS SECTION (Large Premium Project Showcase Cards) -->
+      <section id="projects" class="py-section-sm md:py-section-lg border-b border-champagne/15">
+        <div class="max-w-[1200px] mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-dusty-rose">Selected Work</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-warm-ivory">Featured Projects</h2>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-xl items-stretch">
+
+            <!-- Project 1: LabSlot -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-burgundy rounded-lg border border-champagne/25 overflow-hidden flex flex-col justify-between transition-transform duration-hover-lift ease-hover-lift hover:-translate-y-1 hover:border-champagne/55">
+              <div>
+                <div class="relative overflow-hidden border-b border-champagne/20 bg-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAt_5zw0pZpnxp9WvIiwKx6TgP08lAaefpY3lH-G1UQxK9TeZOHQHkyehO1NG_Ps-YaOADFU_JkEdwI8LZoKtEUXI34hU2HrXoLakC8cOhc8PPdIedvoTHjm9Cmn7b2wmFwHJWR67YWXxZsSOelCmrXo7rzH0LoD7SSWmQQbUSy8rK5EmWktMeu1gIMsMk5do0v0C9DXBt9_4E-x4TTsX9WYFyuJkp4kkw2m16IvAwtbWdLBiCabqzGkwE" alt="LabSlot Lab Availability Finder interface preview" class="w-full aspect-video object-cover transition-transform duration-hover-lift ease-hover-lift hover:scale-105" data-stitch-original-src="0ed25babf1818ff7===../../images/project_labslot.jpg">
+                </div>
+                <div class="p-gutter-xl flex flex-col gap-gutter-md">
+                  <header class="flex flex-col gap-gutter-xs">
+                    <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-dusty-rose">Campus Utility Platform</span>
+                    <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-warm-ivory">LabSlot – Lab Availability Finder</h3>
+                  </header>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                    A real-time laboratory discovery and scheduling platform enabling students and faculty to check live lab occupancy, filter by workstation equipment, and reserve open slots without scheduling conflicts.
+                  </p>
+                  <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-xs">
+                    <span data-design-text-token="label-md" class="font-label text-label-md px-gutter-md py-1 rounded-full bg-wine-black/60 text-champagne border border-champagne/20">React</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md px-gutter-md py-1 rounded-full bg-wine-black/60 text-champagne border border-champagne/20">JavaScript</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md px-gutter-md py-1 rounded-full bg-wine-black/60 text-champagne border border-champagne/20">SQL</span>
+                  </div>
+                </div>
+              </div>
+              <footer class="px-gutter-xl py-gutter-lg border-t border-champagne/15 flex items-center justify-between gap-gutter-md">
+                <a href="#contact" class="inline-flex items-center gap-gutter-xs text-champagne font-body text-label-lg hover:text-warm-ivory transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Request Live Demo</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_outward</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Project 2: Online Examination System -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-burgundy rounded-lg border border-champagne/25 overflow-hidden flex flex-col justify-between transition-transform duration-hover-lift ease-hover-lift hover:-translate-y-1 hover:border-champagne/55">
+              <div>
+                <div class="relative overflow-hidden border-b border-champagne/20 bg-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCz34f0W2IQwFFD5NvPfdEYy6vw4IRMW_egjDkLF9wclLeYedIZTa1cMdmceLoKbuA0Eln6nIwk2G6vr7ugpmR5TR0iOJgdlT2itkBc2eJUl5T7ldKLMbf6Y--Utzllq_wXk7qR7m9cTxh0dFWBW4xTHrxD3ymrhyYkUaXDZCiJw_RDkaCw81oO2dEXE0JO9IlEBhmuxdAqKKHG9g9qUR5ixfoYoO9t6p3dG1j4s6zenlqzwvb7Hsd2EihCSur-" alt="Online Examination System interface preview" class="w-full aspect-video object-cover transition-transform duration-hover-lift ease-hover-lift hover:scale-105" data-stitch-original-src="b713f3046116c278===../../images/project_exam_system.jpg">
+                </div>
+                <div class="p-gutter-xl flex flex-col gap-gutter-md">
+                  <header class="flex flex-col gap-gutter-xs">
+                    <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-dusty-rose">Assessment Architecture</span>
+                    <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-warm-ivory">Online Examination System</h3>
+                  </header>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                    A structured digital assessment portal featuring timed test sessions, automated objective grading, question-bank management, and instant performance analytics for educators and learners.
+                  </p>
+                  <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-xs">
+                    <span data-design-text-token="label-md" class="font-label text-label-md px-gutter-md py-1 rounded-full bg-wine-black/60 text-champagne border border-champagne/20">Python</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md px-gutter-md py-1 rounded-full bg-wine-black/60 text-champagne border border-champagne/20">HTML &amp; CSS</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md px-gutter-md py-1 rounded-full bg-wine-black/60 text-champagne border border-champagne/20">SQL</span>
+                  </div>
+                </div>
+              </div>
+              <footer class="px-gutter-xl py-gutter-lg border-t border-champagne/15 flex items-center justify-between gap-gutter-md">
+                <a href="#contact" class="inline-flex items-center gap-gutter-xs text-champagne font-body text-label-lg hover:text-warm-ivory transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Request Live Demo</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_outward</span>
+                </a>
+              </footer>
+            </article>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- CERTIFICATIONS SECTION (Space for Actual Certificate Images) -->
+      <section id="certifications" class="py-section-sm md:py-section-lg bg-burgundy/30 border-b border-champagne/15">
+        <div class="max-w-[1200px] mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-dusty-rose">Credentials</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-warm-ivory">Certifications</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+
+            <!-- Certificate Slot 1 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-burgundy rounded-lg border border-champagne/25 p-gutter-lg flex flex-col justify-between gap-gutter-md transition-transform duration-hover-lift ease-hover-lift hover:-translate-y-1 hover:border-champagne/50">
+              <div class="flex flex-col gap-gutter-md">
+                <!-- Certificate Image Frame -->
+                <div class="w-full aspect-[16/10] rounded-md border border-dashed border-champagne/35 bg-wine-black/70 flex flex-col items-center justify-center gap-gutter-xs p-gutter-md text-center">
+                  <span class="material-symbols-outlined text-champagne text-[28px]" aria-hidden="true">workspace_premium</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-champagne">Certificate Image Slot</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Place scanned AI &amp; ML credential here</span>
+                </div>
+                <header class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-warm-ivory">AI &amp; Machine Learning Foundations</h3>
+                  <p data-design-text-token="label-md" class="font-label text-label-md text-dusty-rose">Verified Specialization</p>
+                </header>
+              </div>
+              <div class="pt-gutter-sm border-t border-champagne/15 flex items-center justify-between">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-champagne">Credential Ready</span>
+                <span class="material-symbols-outlined text-champagne text-[18px]" aria-hidden="true">verified</span>
+              </div>
+            </article>
+
+            <!-- Certificate Slot 2 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-burgundy rounded-lg border border-champagne/25 p-gutter-lg flex flex-col justify-between gap-gutter-md transition-transform duration-hover-lift ease-hover-lift hover:-translate-y-1 hover:border-champagne/50">
+              <div class="flex flex-col gap-gutter-md">
+                <!-- Certificate Image Frame -->
+                <div class="w-full aspect-[16/10] rounded-md border border-dashed border-champagne/35 bg-wine-black/70 flex flex-col items-center justify-center gap-gutter-xs p-gutter-md text-center">
+                  <span class="material-symbols-outlined text-champagne text-[28px]" aria-hidden="true">code_blocks</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-champagne">Certificate Image Slot</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Place Python &amp; Data credential here</span>
+                </div>
+                <header class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-warm-ivory">Python Programming &amp; SQL</h3>
+                  <p data-design-text-token="label-md" class="font-label text-label-md text-dusty-rose">Technical Certification</p>
+                </header>
+              </div>
+              <div class="pt-gutter-sm border-t border-champagne/15 flex items-center justify-between">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-champagne">Credential Ready</span>
+                <span class="material-symbols-outlined text-champagne text-[18px]" aria-hidden="true">verified</span>
+              </div>
+            </article>
+
+            <!-- Certificate Slot 3 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-burgundy rounded-lg border border-champagne/25 p-gutter-lg flex flex-col justify-between gap-gutter-md transition-transform duration-hover-lift ease-hover-lift hover:-translate-y-1 hover:border-champagne/50">
+              <div class="flex flex-col gap-gutter-md">
+                <!-- Certificate Image Frame -->
+                <div class="w-full aspect-[16/10] rounded-md border border-dashed border-champagne/35 bg-wine-black/70 flex flex-col items-center justify-center gap-gutter-xs p-gutter-md text-center">
+                  <span class="material-symbols-outlined text-champagne text-[28px]" aria-hidden="true">web</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-champagne">Certificate Image Slot</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Place Web &amp; React credential here</span>
+                </div>
+                <header class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-warm-ivory">Modern Web &amp; React Development</h3>
+                  <p data-design-text-token="label-md" class="font-label text-label-md text-dusty-rose">Frontend Engineering</p>
+                </header>
+              </div>
+              <div class="pt-gutter-sm border-t border-champagne/15 flex items-center justify-between">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-champagne">Credential Ready</span>
+                <span class="material-symbols-outlined text-champagne text-[18px]" aria-hidden="true">verified</span>
+              </div>
+            </article>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- CONTACT SECTION -->
+      <section id="contact" class="py-section-sm md:py-section-lg relative overflow-hidden">
+        <div class="max-w-[1200px] mx-auto px-gutter-lg">
+          <div class="bg-burgundy rounded-xl border border-champagne/30 p-gutter-xl md:p-section-sm flex flex-col gap-gutter-xl relative overflow-hidden">
+            <div class="absolute -right-24 -top-24 w-72 h-72 burgundy-radial-glow pointer-events-none" aria-hidden="true"></div>
+
+            <div class="flex flex-col gap-gutter-md max-w-2xl">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-dusty-rose">Connect</span>
+              <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-warm-ivory text-balance">
+                Let&#39;s Create Something Extraordinary.
+              </h2>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty">
+                Open to software development internships, AI &amp; ML research collaborations, and thoughtful engineering projects.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+              <!-- GitHub -->
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-wine-black/70 rounded-md border border-champagne/25 p-gutter-lg flex flex-col gap-gutter-sm transition-colors duration-state-change ease-state-change hover:bg-surface-container-high hover:border-champagne/60">
+                <div class="flex items-center justify-between gap-gutter-md">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-warm-ivory">GitHub</span>
+                  <span class="material-symbols-outlined text-champagne text-[20px]" aria-hidden="true">arrow_outward</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Repositories, codebases &amp; experiments</p>
+              </a>
+
+              <!-- LinkedIn -->
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-wine-black/70 rounded-md border border-champagne/25 p-gutter-lg flex flex-col gap-gutter-sm transition-colors duration-state-change ease-state-change hover:bg-surface-container-high hover:border-champagne/60">
+                <div class="flex items-center justify-between gap-gutter-md">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-warm-ivory">LinkedIn</span>
+                  <span class="material-symbols-outlined text-champagne text-[20px]" aria-hidden="true">arrow_outward</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Academic &amp; professional profile</p>
+              </a>
+
+              <!-- Email -->
+              <a href="mailto:srishti.navin@example.com" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-wine-black/70 rounded-md border border-champagne/25 p-gutter-lg flex flex-col gap-gutter-sm transition-colors duration-state-change ease-state-change hover:bg-surface-container-high hover:border-champagne/60">
+                <div class="flex items-center justify-between gap-gutter-md">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-warm-ivory">Email</span>
+                  <span class="material-symbols-outlined text-champagne text-[20px]" aria-hidden="true">mail</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Direct message &amp; inquiries</p>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Editorial Footer -->
+    <footer class="border-t border-champagne/15 py-gutter-xl bg-wine-black">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+          Srishti Navin — CSE (AI &amp; ML) Portfolio
+        </p>
+        <p data-design-text-token="label-md" class="font-label text-label-md text-champagne">
+          Bengaluru, India
+        </p>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Resume Preview Toast -->
+  <div id="resume-toast" role="status" aria-live="polite" hidden class="fixed bottom-6 right-6 z-50 max-w-sm bg-burgundy border border-champagne/50 rounded-md p-gutter-md flex items-center gap-gutter-md">
+    <span class="material-symbols-outlined text-champagne text-[22px]" aria-hidden="true">description</span>
+    <div class="flex flex-col">
+      <span data-design-text-token="label-lg" class="font-body text-label-lg text-warm-ivory">Resume Ready</span>
+      <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Srishti_Navin_Resume.pdf</span>
+    </div>
+    <button id="close-toast" type="button" aria-label="Close notification" class="text-champagne hover:text-warm-ivory ml-auto">
+      <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+    </button>
+  </div>
+
+  <script>
+    (function () {
+      // Mobile navigation toggle
+      var menuToggle = document.getElementById('mobile-menu-toggle');
+      var mobileDrawer = document.getElementById('mobile-nav-drawer');
+      if (menuToggle && mobileDrawer) {
+        menuToggle.addEventListener('click', function () {
+          var isHidden = mobileDrawer.hasAttribute('hidden');
+          if (isHidden) {
+            mobileDrawer.removeAttribute('hidden');
+            menuToggle.setAttribute('aria-expanded', 'true');
+          } else {
+            mobileDrawer.setAttribute('hidden', '');
+            menuToggle.setAttribute('aria-expanded', 'false');
+          }
+        });
+        var mobileLinks = mobileDrawer.querySelectorAll('.mobile-nav-link');
+        mobileLinks.forEach(function (link) {
+          link.addEventListener('click', function () {
+            mobileDrawer.setAttribute('hidden', '');
+            menuToggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      // Interactive Skill Filtering
+      var filterBtns = document.querySelectorAll('.skill-filter-btn');
+      var skillCards = document.querySelectorAll('.skill-card');
+      var spotlightTitle = document.getElementById('spotlight-title');
+      var spotlightRole = document.getElementById('spotlight-role');
+      var spotlightDetail = document.getElementById('spotlight-detail');
+
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var filter = btn.getAttribute('data-filter');
+          filterBtns.forEach(function (b) {
+            b.setAttribute('aria-pressed', 'false');
+            b.classList.remove('bg-rose-red', 'text-on-primary', 'border-champagne/50');
+            b.classList.add('bg-burgundy', 'text-warm-ivory', 'border-champagne/25');
+          });
+          btn.setAttribute('aria-pressed', 'true');
+          btn.classList.remove('bg-burgundy', 'text-warm-ivory', 'border-champagne/25');
+          btn.classList.add('bg-rose-red', 'text-on-primary', 'border-champagne/50');
+
+          skillCards.forEach(function (card) {
+            var cat = card.getAttribute('data-category');
+            if (filter === 'all' || cat === filter) {
+              card.removeAttribute('hidden');
+            } else {
+              card.setAttribute('hidden', '');
+            }
+          });
+        });
+      });
+
+      // Interactive Skill Spotlight Selection
+      skillCards.forEach(function (card) {
+        card.addEventListener('click', function () {
+          skillCards.forEach(function (c) {
+            c.classList.remove('bg-rose-red/25', 'border-champagne/60');
+            c.classList.add('bg-burgundy', 'border-champagne/20');
+          });
+          card.classList.remove('bg-burgundy', 'border-champagne/20');
+          card.classList.add('bg-rose-red/25', 'border-champagne/60');
+
+          if (spotlightTitle) spotlightTitle.textContent = card.getAttribute('data-skill');
+          if (spotlightRole) spotlightRole.textContent = card.getAttribute('data-role');
+          if (spotlightDetail) spotlightDetail.textContent = card.getAttribute('data-detail');
+        });
+      });
+
+      // Resume Button Feedback
+      var resumeBtn = document.getElementById('resume-btn');
+      var resumeToast = document.getElementById('resume-toast');
+      var closeToast = document.getElementById('close-toast');
+      if (resumeBtn && resumeToast) {
+        resumeBtn.addEventListener('click', function () {
+          resumeToast.removeAttribute('hidden');
+          setTimeout(function () {
+            resumeToast.setAttribute('hidden', '');
+          }, 4000);
+        });
+      }
+      if (closeToast && resumeToast) {
+        closeToast.addEventListener('click', function () {
+          resumeToast.setAttribute('hidden', '');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
